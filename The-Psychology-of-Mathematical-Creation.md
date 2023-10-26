@@ -5,7 +5,7 @@
 What is the the psychology of mathematical creation?
 
 
-How does it influence:
+How does it influence the evolution of mathematics:
 
 
 Works discussing the nature of psychology of mathematical creation:
