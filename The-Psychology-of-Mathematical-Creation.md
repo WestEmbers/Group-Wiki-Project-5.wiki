@@ -10,6 +10,7 @@ Works discussing the nature of psychology of mathematical creation:
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
+A brief survey on the psychology of the two great minds in mathematical history, Newton and Einstein
 
 # Citations:
 
