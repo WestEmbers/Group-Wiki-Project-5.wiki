@@ -1,5 +1,5 @@
 
-<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="1000" height="800">
+<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="400" height="500">
 
 What is the the psychology of mathematical creation?
 
