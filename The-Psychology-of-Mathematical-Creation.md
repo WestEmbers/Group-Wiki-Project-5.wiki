@@ -1,0 +1,14 @@
+What is the the psychology of mathematical creation?
+
+
+How does it influence:
+
+
+Works discussing the nature of psychology of mathematical creation:
+
+
+![image](https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f)
+
+
+Citations:
+Hadamard, J. (1954). The Psychology of Invention in the mathematical field. Dover. 
