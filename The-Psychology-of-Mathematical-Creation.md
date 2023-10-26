@@ -16,5 +16,5 @@ Works discussing the nature of psychology of mathematical creation:
 
 # Citations:
 
-Hadamard, J. (1954). The Psychology of Invention in the mathematical field. Dover. 
+Hadamard, J. (1954). The Psychology of Invention in the mathematical field. Dover.  
 Poincaré, H. (1910). Mathematical creation. The Monist, 321-335.
