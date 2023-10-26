@@ -2,7 +2,7 @@
 
 
 
-How does it influence the evolution of mathematics:
+How does/has it influenced the evolution of mathematics:
 
 
 # Works discussing the nature of psychology of mathematical creation:
