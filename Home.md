@@ -4,6 +4,5 @@ Our wiki project is about some of the more cerebral and heady topics regarding t
 [Is Mathematics Invented or Discovered](https://github.com/WestEmbers/Group-Wiki-Project-5/wiki/Is-Mathematics-Invented-or-Discovered%3F)
 --Nicole Smith
 
-
-[The Psychology of Mathematical Creation](https://github.com/WestEmbers/Group-Wiki-Project-5/wiki/The-Psychology-of-Mathematical-Creation)
---Marsev
+### [The Psychology of Mathematical Creation](https://github.com/WestEmbers/Group-Wiki-Project-5/wiki/The-Psychology-of-Mathematical-Creation)
+--Marsev Siliezar
