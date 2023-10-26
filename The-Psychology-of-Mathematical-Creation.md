@@ -1,16 +1,17 @@
-What is the the psychology of mathematical creation?
+# What is the the psychology of mathematical creation?
 
-<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
+
 
 How does it influence the evolution of mathematics:
 
 
-Works discussing the nature of psychology of mathematical creation:
+# Works discussing the nature of psychology of mathematical creation:
 
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
-A brief survey on the psychology of two great minds in mathematical history, Newton and Einstein
+# A brief survey on the psychology of two great minds in mathematical history, Newton and Einstein
+<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
 
 # Citations:
 
