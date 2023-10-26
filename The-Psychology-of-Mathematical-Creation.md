@@ -16,5 +16,5 @@
 # Citations:
 
 Hadamard, J. (1954). The Psychology of Invention in the mathematical field. Dover.  
-Poincaré, H. (1910). Mathematical creation. The Monist, 321-335.
+Poincaré, H. (1910). Mathematical creation. The Monist, 321-335.  
 Einstein, A., Gutfreund, H., &amp; Renn, J. (2019). Relativity: The special and the general theory: 100th anniversary edition. Princeton University Press. 
