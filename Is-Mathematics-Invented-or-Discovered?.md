@@ -6,8 +6,7 @@ One of the biggest controversial debates in mathematics history is the question,
 
 # The Invention of Mathematics
 
+# The Discovery of Mathematics 
 
-
-# The Discovery of Mathematics
 #Citations
 
