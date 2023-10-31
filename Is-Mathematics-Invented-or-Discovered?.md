@@ -9,6 +9,5 @@ One of the biggest controversial debates in mathematics history is the question,
 
 
 # The Discovery of Mathematics
-
-
 #Citations
+
