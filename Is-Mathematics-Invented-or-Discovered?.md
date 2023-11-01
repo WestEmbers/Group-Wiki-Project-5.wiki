@@ -7,7 +7,7 @@ One of the biggest controversial debates in mathematics history is the question,
 
 Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
 
-
+![](https://images.app.goo.gl/PLqozV53MWjVVEgt5)
 
 # The Discovery of Mathematics 
 
