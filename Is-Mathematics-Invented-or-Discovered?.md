@@ -5,10 +5,13 @@ One of the biggest controversial debates in mathematics history is the question,
 
 # The Invention of Mathematics
 
-A
+Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
+
+
 
 # The Discovery of Mathematics 
 
+Is mathematics discovered, due to the information already being out in the world and human beings are just finding it? 
 
 
 
