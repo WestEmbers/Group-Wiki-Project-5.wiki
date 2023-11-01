@@ -17,10 +17,6 @@ One of the famous mathematicians from the 1900's known as Bertrand Arthur Willia
 
 
 
-<img srt=![](https://images.app.goo.gl/GvkB8WmGweqCcics5)
-
-
-
 
 # Citations
 
