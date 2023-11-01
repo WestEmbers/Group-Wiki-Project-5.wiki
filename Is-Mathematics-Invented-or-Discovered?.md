@@ -13,6 +13,10 @@ Is mathematics invented by human beings trying to impose our way of thinking on 
 
 Is mathematics discovered, due to the information already being out in the world and human beings are just finding it? 
 
+https://en.wikipedia.org/wiki/Bertrand_Russell#/media/File:Bertrand_Russell_1957.jpg
+
+One of the famous mathematicains from the 1900's known as Bertrand Arthur William Russell is known deo
+
 
 
 # Citations
