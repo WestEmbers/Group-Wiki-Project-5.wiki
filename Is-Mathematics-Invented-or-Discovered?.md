@@ -16,7 +16,7 @@ Is mathematics discovered, due to the information already being out in the world
 
 One of the famous mathematicians from the 1900's known as Bertrand Arthur William Russell is known for his discovery of 
 
-<img src= https://en.wikipedia.org/wiki/Bertrand_Russell#/media/File:Bertrand_Russell_1957.jpg
+<img src=https://en.wikipedia.org/wiki/Bertrand_Russell#/media/File:Bertrand_Russell_1957.jpg
 
 
 
