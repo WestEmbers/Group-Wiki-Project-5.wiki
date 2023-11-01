@@ -7,7 +7,6 @@ One of the biggest controversial debates in mathematics history is the question,
 
 Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
 
-![](https://images.app.goo.gl/PLqozV53MWjVVEgt5)
 
 # The Discovery of Mathematics 
 
@@ -16,7 +15,7 @@ Is mathematics discovered, due to the information already being out in the world
 
 One of the famous mathematicians from the 1900's known as Bertrand Arthur William Russell is known for his discovery of 
 
-![](https://images.app.goo.gl/PLqozV53MWjVVEgt5)
+![](https://images.app.goo.gl/GvkB8WmGweqCcics5)
 
 
 
