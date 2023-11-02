@@ -1,17 +1,20 @@
 # What is the the psychology of mathematical creation?
-
+The psychology of mathematical creation is the study of the mindsets, traits, and attributes that have been found to be conducive to the process of mathematical creation. At its core, it is an inquisition into the nature of the human ability to discover the mathematical constructs that reality seems to conform to. It asks for what reason is the human mind, or particular human minds, able to comprehend and advance these constructs. It is clear, without further clarification, that mathematical understanding, particularly at the fringes of mathematical discovery, is not universal and oftentimes not intuitive 
 
 
 # How does/has it influenced the evolution of mathematics:
 
 
 # Works discussing the nature of psychology of mathematical creation:
+Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its study. Nonetheless, 
 
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
 # A brief survey on the psychology of two great minds in mathematical history, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
+
+# A sidenote on mathematical psychology
 
 # Citations:
 
