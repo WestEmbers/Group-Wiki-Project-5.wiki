@@ -7,13 +7,13 @@ The evolution of mathematics is wholly contingent on the psychology of the indiv
 
 
 # Works discussing the nature of psychology of mathematical creation:
-Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its research and study. Nonetheless, it has been touched upon in several works. Among them, is Poincare's "Mathematical Creation", wherein Poincare expounds on the nature of mathematical creation and questions the inability of the human mind to fully encompass the logic of mathematics. Additionally,  The Psychology of Invention in the Mathematical Field.
+Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its research and study. Nonetheless, it has been touched upon in several works. Among them, is Poincare's "Mathematical Creation", wherein Poincare expounds on the nature of mathematical creation and questions the inability of the human mind to fully encompass the logic of mathematics. Additionally,  The Psychology of Invention in the Mathematical Field discusses the cognitive processes that work within the mind to give rise to mathematical discovery.
 
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
 # A brief survey on the psychology of two influential minds in mathematical history, Newton and Einstein
-<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
+<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
 Newton helped to define calculus and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
 
 # A sidenote on mathematical psychology
