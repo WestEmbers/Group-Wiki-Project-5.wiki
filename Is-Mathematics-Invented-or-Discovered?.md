@@ -20,7 +20,7 @@ Is mathematics discovered, due to the information already being out in the world
 ![](https://cdn.thecollector.com/wp-content/uploads/2022/12/bertrand-russell-paradox-explained.jpg?width=750&quality=70)
 
 
-One of the famous mathematicians from the 1900's known as Bertrand Russell who is known for his discovery of the "Russells paradox". "Russell's contributions relating to mathematics include his **discovery** of Russell's paradox, his defense of logicism, his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus." In which is known as one of the most famous paradox in history.
+One of the famous mathematicians from the 1900's known as Bertrand Russell who is known for his discovery of the "Russells paradox". "Russell's contributions relating to mathematics include his **discovery** of Russell's paradox, his defense of logicism, his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus." (Bertrand Arthur William Russell, n.d.) In which is known as one of the most famous paradox in history.
 
 
 
@@ -31,3 +31,6 @@ One of the famous mathematicians from the 1900's known as Bertrand Russell who i
 # Citations
 
 Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
+
+
+Bertrand Arthur William Russell. (1996). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russell/
