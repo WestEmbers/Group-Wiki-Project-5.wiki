@@ -15,7 +15,8 @@ Is mathematics invented by human beings trying to impose our way of thinking on 
 
 Is mathematics discovered, due to the information already being out in the world and human beings are just finding it? 
 
-https://www.daviddarling.info/images4/Russell_Bertrand.jpg
+
+![](https://www.daviddarling.info/images4/Russell_Bertrand.jpg)
 
 
 
