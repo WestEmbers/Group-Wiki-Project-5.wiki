@@ -30,3 +30,4 @@ One of the famous mathematicians from the 1900's known as Bertrand Russell who i
 
 # Citations
 
+Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
