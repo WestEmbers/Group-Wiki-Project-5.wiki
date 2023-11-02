@@ -3,6 +3,7 @@ The psychology of mathematical creation is the study of the mindsets, traits, an
 
 
 # How does/has it influenced the evolution of mathematics:
+The evolution of mathematics is wholly contingent on the psychology of the individuals pursuing its advancement
 
 
 # Works discussing the nature of psychology of mathematical creation:
@@ -11,10 +12,11 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
-# A brief survey on the psychology of two great minds in mathematical history, Newton and Einstein
+# A brief survey on the psychology of two influential minds in mathematical history, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
 
 # A sidenote on mathematical psychology
+Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. 
 
 # Citations:
 
