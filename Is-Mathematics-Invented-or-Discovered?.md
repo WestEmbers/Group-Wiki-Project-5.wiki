@@ -33,4 +33,4 @@ One of the famous mathematicians from the 1900's known as Bertrand Russell who i
 Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
 
 
-Bertrand Arthur William Russell. (1996). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russell/
+Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russel
