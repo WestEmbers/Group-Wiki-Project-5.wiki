@@ -6,6 +6,7 @@
 One of the biggest controversial debates in mathematics history is the question, "is mathematics invented or discovered?". There are two sides of mathematics, where it has its reality in which you can study independently of its role in physics. An the other side in which is how mathematics really reveals the real worlds operation in a certain sense in how we are able to understand mathematics. 
 
 
+# Why is Mathematics an Intricate Fusion of Invention and Discoveries
 
 
 # The Invention of Mathematics
