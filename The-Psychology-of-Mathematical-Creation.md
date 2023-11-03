@@ -3,7 +3,7 @@ The psychology of mathematical creation is the study of the mindsets, traits, an
 
 
 # How does/has it influenced the evolution of mathematics:
-The evolution of mathematics is wholly contingent on the psychology of the individuals pursuing its advancement. The ways in which those people were influenced by their biases and the limitation those biases placed  on their ability to research new mathematics. For example, the history of imaginary numbers is rife with mathematics unwilling to accept them, and so they were ignored, wholly due to the biases of the people doing the work. 
+The evolution of mathematics is wholly contingent on the psychology of the individuals pursuing its advancement. The ways in which those people were influenced by their biases and the limitation those biases placed  on their ability to research new mathematics. For example, the history of imaginary numbers is rife with mathematicians unwilling to accept them, and so they were ignored, wholly due to the biases of the people doing the work. 
 
 
 # Works discussing the nature of psychology of mathematical creation:
