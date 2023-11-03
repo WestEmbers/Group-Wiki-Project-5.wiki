@@ -8,6 +8,8 @@ One of the biggest controversial debates in mathematics history is the question,
 
 # The Philosophical and Intellectual Debate on the Invention or Discovery of Mathematics
 
+In this section we will discuss why this concept is important and tackle why this is a common debate in the mathematical world. 
+
 
 # The Invention of Mathematics
 
