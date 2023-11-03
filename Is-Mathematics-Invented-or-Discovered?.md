@@ -6,9 +6,10 @@
 One of the biggest controversial debates in mathematics history is the question, "is mathematics invented or discovered?". There are two sides of mathematics, where it has its reality in which you can study independently of its role in physics. An the other side in which is how mathematics really reveals the real worlds operation in a certain sense in how we are able to understand mathematics. 
 
 
-# The Philosophical and Intellectual Debate on the Invention or Discovery of Mathematics
+# The Philosophical and Intellectual debate on the Invention or Discovery of Mathematics
 
-In this section we will discuss why this concept is important and tackle why this is a common debate in the mathematical world. 
+The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023)
+
 
 
 # The Invention of Mathematics
@@ -37,3 +38,5 @@ Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollecto
 
 
 Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russel
+
+“Mathematics.” Merriam-Webster.com Dictionary, Merriam-Webster, https://www.merriam-webster.com/dictionary/mathematics. Accessed 3 Nov. 2023.
