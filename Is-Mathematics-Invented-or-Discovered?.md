@@ -14,8 +14,9 @@ One of the biggest controversial debates in mathematics history is the question,
 ![](https://www.med.tottori-u.ac.jp/hatsumeigaku/files/11230.gif)
 
 
-The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023). So what is the difference between discovery and invention of mathematics? It is important to note that you cannot invent something that already exists, you can then only discover it. "An invention is creating something totally new with one's own ideas and development. Although an invention id completely new  to the world 
- What leads us to the most important debates in the philosophy of mathematics is the questions of how do we know that 2+7=9? Is it because humans allowed us to form this idea of mathematics or would it still be 2+7=9 even if humans were never created? This is just one simple questions that can lead us down the path of the invention or discovery of mathematics, which has been in topic for thousands of years. 
+The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023). So what is the difference between discovery and invention of mathematics? It is important to note that you cannot invent something that already exists, you can then only discover it. "An invention is creating something totally new with one's own ideas and development. Although an invention is completely new  to the world, the physical material needed for it production already exists, innovated from the ideas and experiences of the individual." (What Is the Difference Between a Discovery and an Invention? | the Wonders of Invention, n.d.-a)
+
+What leads us to the most important debates in the philosophy of mathematics is the questions of how do we know that 2+7=9? Is it because humans allowed us to form this idea of mathematics or would it still be 2+7=9 even if humans were never created? This is just one simple questions that can lead us down the path of the invention or discovery of mathematics, which has been in topic for thousands of years. 
 
 
 
