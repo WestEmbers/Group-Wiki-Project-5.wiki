@@ -8,7 +8,7 @@ One of the biggest controversial debates in mathematics history is the question,
 
 # The Philosophical and Intellectual debate on the Invention or Discovery of Mathematics
 
-The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023). So what is the difference between discovery and invention of mathematics? It is important to note that you cannot invent something that already exists, you can then only discover it. For example mathematical theorems are discoveries while proves are inventions along with methods of proofs. 
+The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023). So what is the difference between discovery and invention of mathematics? It is important to note that you cannot invent something that already exists, you can then only discover it. For example mathematical theorems are discoveries while proves are inventions along with methods of proofs. What leads us to the most important debates in philosophy of mathematics is the questions of how do we know that 2+7=9? Is it because humans allowed us to form this idea of mathematics or would it still be 2+7=9 even if humans were never created? 
 
 
 
