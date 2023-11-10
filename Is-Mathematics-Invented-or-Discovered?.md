@@ -47,3 +47,6 @@ Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollecto
 Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russel
 
 “Mathematics.” Merriam-Webster.com Dictionary, Merriam-Webster, https://www.merriam-webster.com/dictionary/mathematics. Accessed 3 Nov. 2023.
+
+
+What is the difference between a discovery and an invention? | The wonders of invention. (n.d.-b). https://www.med.tottori-u.ac.jp/hatsumeigaku/en/difference.html
