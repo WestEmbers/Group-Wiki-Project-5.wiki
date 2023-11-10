@@ -10,9 +10,8 @@ One of the biggest controversial debates in mathematics history is the question,
 
 
 
+
 ![](https://www.med.tottori-u.ac.jp/hatsumeigaku/files/11230.gif)
-
-
 
 
 The word "mathematics, is known as the science that is concerned with numbers and their properties, relations, and operations and with shapes in space and the structure and measurements." (“Mathematics,” 2023). So what is the difference between discovery and invention of mathematics? It is important to note that you cannot invent something that already exists, you can then only discover it. "An invention is creating something totally new with one's own ideas and development. Although an invention id completely new  to the world 
