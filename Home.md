@@ -6,5 +6,4 @@ Our wiki project is about some of the more cerebral and heady topics regarding t
 
 
 ### [The Psychology of Mathematical Creation](https://github.com/WestEmbers/Group-Wiki-Project-5/wiki/The-Psychology-of-Mathematical-Creation)
---How does human understanding play a role in mathematical creation, what do the minds of the people help progress it have in common. These questions and more define the scope of what we will be exploring here.
---Marsev Siliezar
+-- How does human understanding play a role in mathematical creation, what do the minds of the people who help to progress it have in common. These questions and more define the scope of what we will be exploring here.
