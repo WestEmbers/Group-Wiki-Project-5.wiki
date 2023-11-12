@@ -21,7 +21,22 @@ What leads us to the most important debates in the philosophy of mathematics is 
 
 # The Invention of Mathematics
 
+![](https://www.famousscientists.org/scientist-photos/john-von-neumann.jpg)
+
 Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
+
+
+
+
+
+
+The invention of mathematics is known as one of the greatest inventions created by humans. "The study of mathematics is concerned with the logical connections between reason, quantity, order, and shape. 
+
+Mathematics is constantly being discovered and developed by mathematicians all over the world. 
+
+
+"Mathematics could stand as humanity's greatest inventions.
+
 
 
 # The Discovery of Mathematics 
