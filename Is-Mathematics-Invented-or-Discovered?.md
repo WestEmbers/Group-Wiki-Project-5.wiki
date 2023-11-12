@@ -30,7 +30,11 @@ The fundament theorem of John von Neumann's game theorem states:
 
 
 1.) The game is finite both in that the number of options at each move is finite and in that the game always ends in a finite number of moves.
+
+
 2.)It is a zero-sum game: One player’s gain is exactly the other’s loss.
+
+
 3.)The game is one of complete information: Each player knows precisely all the options available to him and to his opponent, the value of each possible outcome of the game, and his own and his opponent’s scales of values.
 
 ![](https://studiousguy.com/wp-content/uploads/2019/04/What-is-game-theory.jpg)
