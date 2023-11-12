@@ -1,4 +1,4 @@
-<img src="https://static.scientificamerican.com/sciam/cache/file/DD908CD8-477A-48E7-BCD801C8ED9E3F40_source.jpg?w=590&h=800&3616F05F-7B05-4FD2-802A1B1CB4A76A52" width="800" height="500">
+<img src="https://static.scientificamerican.com/sciam/cache/file/DD908CD8-477A-48E7-BCD801C8ED9E3F40_source.jpg?w=590&h=800&3616F05F-7B05-4FD2-802A1B1CB4A76A52" width="800" height="500"> 
 (Cepelewicz, 2016)
 
 # What is the the psychology of mathematical creation?
