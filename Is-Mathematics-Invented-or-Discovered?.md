@@ -36,6 +36,7 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/5/5e/The_Principles_of_Mathematics.jpg)
+"The Principles of Mathematics, by Bertrand Russell"
 
 
 
