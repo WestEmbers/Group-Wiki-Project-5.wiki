@@ -72,9 +72,9 @@ The physiology of the invention or discovery of mathematics is a large abundance
 
 * [Is Math Discovered or Invented?- Jeff Dekofsky](https://www.youtube.com/watch?v=X_xR5Kes4Rs)
 
-* [Is Mathematics Discovered Or Invented, by Robert Marks II](https://evolutionnews.org/2023/07/is-mathematics-discovered-or-invented/)
+* [Is Mathematics Discovered Or Invented- Robert Marks II](https://evolutionnews.org/2023/07/is-mathematics-discovered-or-invented/)
 
-* [The Psychology Behind Mathematical Thinking, by Cantor's Paradise ](https://www.cantorsparadise.com/the-psychology-behind-mathematical-thinking-4fdc3ab32bfe)
+* [The Psychology Behind Mathematical Thinking- Cantor's Paradise ](https://www.cantorsparadise.com/the-psychology-behind-mathematical-thinking-4fdc3ab32bfe)
 
 
 
