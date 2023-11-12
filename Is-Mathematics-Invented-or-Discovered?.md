@@ -21,9 +21,11 @@ What leads us to the most important debates in the philosophy of mathematics is 
 
 # The Invention of Mathematics
 
+Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
+
 ![](https://www.famousscientists.org/scientist-photos/john-von-neumann.jpg)
 
-Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
+One of the famous mathematicians from the 1900's known as John von Neumann who is known for his invention of the "game theory". In which, "The fundamental theorem of John von Neumann's game theory states that in a broad category of games it is always possible to find an equilibrium from which neither player should deviate unilaterally." (Mérő, 1998)
 
 
 
@@ -61,6 +63,8 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 # Citations
 
 Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
+
+Mérő, L. (1998). John von Neumann’s Game Theory. In Springer eBooks (pp. 83–102). https://doi.org/10.1007/978-1-4612-1654-4_6
 
 
 Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
