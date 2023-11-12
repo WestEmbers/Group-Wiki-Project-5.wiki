@@ -60,6 +60,9 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 
 # Citations
 
+Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
+
+
 Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
 
 
@@ -71,3 +74,4 @@ Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andre
 What is the difference between a discovery and an invention? | The wonders of invention. (n.d.-b). https://www.med.tottori-u.ac.jp/hatsumeigaku/en/difference.html
 
 Wikipedia contributors. (2023, July 14). The principles of mathematics. Wikipedia. https://en.wikipedia.org/wiki/The_Principles_of_Mathematics
+
