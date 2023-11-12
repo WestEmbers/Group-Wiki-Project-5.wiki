@@ -34,7 +34,7 @@ The fundament theorem of John von Neumann's game theorem states:
 
 ![](https://studiousguy.com/wp-content/uploads/2019/04/What-is-game-theory.jpg)
 
-The game of chess is one real life example of game theory. In which the game consists upon the players, and how they will use their moves to win the game. Where the rules of chess are known to both players and have to remained unchanged. Meaning the chess is a game of perfect information, and is a great example of game theory. 
+The game of chess is one real life example of game theory. In which the game consists upon the players, and how they will use their moves to win the game. Where the rules of chess are known to both players and have to remained unchanged. Thus chess is a game of perfect information, and is a great example of game theory. 
  
 
 
@@ -87,6 +87,8 @@ The physiology of the invention or discovery of mathematics is a large abundance
 Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
 
 Davis, M. D., & Brams, S. J. (2023, October 9). Game theory | Definition, Facts, & Examples. Encyclopedia Britannica. https://www.britannica.com/science/game-theory
+
+StudiousGuy. (2019, April 22). 6 Real Life Examples Of Game Theory. Studious Guy. https://studiousguy.com/real-life-examples-game-theory/
 
 Mérő, L. (1998b). John von Neumann’s Game Theory. In Springer eBooks (pp. 83–102). https://doi.org/10.1007/978-1-4612-1654-4_6
 
