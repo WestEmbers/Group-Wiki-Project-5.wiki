@@ -24,4 +24,5 @@ Mathematical psychology is a branch of psychological research that focuses on qu
 * Hadamard, J. (1954). The Psychology of Invention in the mathematical field. Dover.  
 * Poincaré, H. (1910). Mathematical creation. The Monist, 321-335.  
 * Einstein, A., Gutfreund, H., &amp; Renn, J. (2019). Relativity: The special and the general theory: 100th anniversary edition. Princeton University Press. 
-Rothenberg, A. (2016, January 30). Einstein’s creative thinking and relativity. Psychology Today. https://www.psychologytoday.com/us/blog/creative-explorations/201601/einsteins-creative-thinking-and-relativity 
+* Rothenberg, A. (2016, January 30). Einstein’s creative thinking and relativity. Psychology Today. https://www.psychologytoday.com/us/blog/creative-explorations/201601/einsteins-creative-thinking-and-relativity 
+* Shubinski, R. (2019, December 12). Isaac Newton: A vindictive, secretive, paranoid genius. Astronomy Magazine. https://astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/ 
