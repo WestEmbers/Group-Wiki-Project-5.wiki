@@ -25,19 +25,23 @@ Is mathematics invented by human beings trying to impose our way of thinking on 
 
 ![](https://www.famousscientists.org/scientist-photos/john-von-neumann.jpg)
 
-One of the famous mathematicians from the 1900's known as John von Neumann who is known for his invention of the "game theory". In which, "The fundamental theorem of John von Neumann's game theory states that in a broad category of games it is always possible to find an equilibrium from which neither player should deviate unilaterally." (Mérő, 1998)
+The invention of mathematics is known as one of the greatest inventions created by humans. Lets discuss an inventor in mathematics that has created the art of thinking strategically. One of the famous mathematicians from the 1900's known as John von Neumann who is known for his invention of the "game theory". "Game theory, is the branch of applied mathematics that provided tools for analyzing situations in which parties, called players, make decisions that are interdependent. The interdependence causes each player to consider the other player's possible decisions, or strategies in formulating a strategy. In which game theory has been applied to a wide variety of situations in which the choices of players interact to affect the outcome." (Davis & Brams, 2023) 
+
+The fundament theorem of John von Neumann's game theorem states: 
+1.) The game is finite both in that the number of options at each move is finite and in that the game always ends in a finite number of moves.
+2.)It is a zero-sum game: One player’s gain is exactly the other’s loss.
+3.)The game is one of complete information: Each player knows precisely all the options available to him and to his opponent, the value of each possible outcome of the game, and his own and his opponent’s scales of values.
+
+![](https://studiousguy.com/wp-content/uploads/2019/04/What-is-game-theory.jpg)
+
+The game of chess is one real life example of game theory. In which the game consists upon the players, and how they will use their moves to win the game. Where the rules of chess are known to both players and have to remained unchanged. Meaning the chess is a game of perfect information, and is a great example of game theory. 
+ 
+
+
+The invention of mathematics is known as one of the greatest inventions created by humans. 
 
 
 
-
-
-
-The invention of mathematics is known as one of the greatest inventions created by humans. "The study of mathematics is concerned with the logical connections between reason, quantity, order, and shape. 
-
-Mathematics is constantly being discovered and developed by mathematicians all over the world. 
-
-
-"Mathematics could stand as humanity's greatest inventions.
 
 
 
@@ -82,16 +86,15 @@ The physiology of the invention or discovery of mathematics is a large abundance
 
 Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
 
-Mérő, L. (1998). John von Neumann’s Game Theory. In Springer eBooks (pp. 83–102). https://doi.org/10.1007/978-1-4612-1654-4_6
+Davis, M. D., & Brams, S. J. (2023, October 9). Game theory | Definition, Facts, & Examples. Encyclopedia Britannica. https://www.britannica.com/science/game-theory
 
+Mérő, L. (1998b). John von Neumann’s Game Theory. In Springer eBooks (pp. 83–102). https://doi.org/10.1007/978-1-4612-1654-4_6
 
 Russell’s Paradox. (2022, December 22). The Collector. https://www.thecollector.com/bertrand-russell-paradox-explained/
-
 
 Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andrews.ac.uk/Biographies/Russel
 
 “Mathematics.” Merriam-Webster.com Dictionary, Merriam-Webster, https://www.merriam-webster.com/dictionary/mathematics. Accessed 3 Nov. 2023.
-
 
 What is the difference between a discovery and an invention? | The wonders of invention. (n.d.-b). https://www.med.tottori-u.ac.jp/hatsumeigaku/en/difference.html
 
