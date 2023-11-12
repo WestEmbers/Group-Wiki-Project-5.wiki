@@ -36,7 +36,7 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/5/5e/The_Principles_of_Mathematics.jpg)
-"The Principles of Mathematics, by Bertrand Russell"
+"The Principles of Mathematics is a 1903 book by Bertrand Russell, in which the author presented his famous paradox and argued his thesis that mathematics and logic are identical." (Wikipedia contributors, 2023)
 
 
 
