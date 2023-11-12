@@ -10,7 +10,6 @@ One of the biggest controversial debates in mathematics history is the question,
 
 
 
-
 ![](https://www.med.tottori-u.ac.jp/hatsumeigaku/files/11230.gif)
 
 
@@ -35,13 +34,6 @@ The fundament theorem of John von Neumann's game theorem states:
 ![](https://studiousguy.com/wp-content/uploads/2019/04/What-is-game-theory.jpg)
 
 The game of chess is one real life example of game theory. In which the game consists upon the players, and how they will use their moves to win the game. Where the rules of chess are known to both players and have to remained unchanged. Thus chess is a game of perfect information, and is a great example of game theory. 
- 
-
-
-The invention of mathematics is known as one of the greatest inventions created by humans. 
-
-
-
 
 
 
