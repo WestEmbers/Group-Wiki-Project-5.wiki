@@ -27,4 +27,5 @@ Mathematical psychology is a branch of psychological research that focuses on qu
 * Rothenberg, A. (2016, January 30). Einstein’s creative thinking and relativity. Psychology Today. https://www.psychologytoday.com/us/blog/creative-explorations/201601/einsteins-creative-thinking-and-relativity 
 * Shubinski, R. (2019, December 12). Isaac Newton: A vindictive, secretive, paranoid genius. Astronomy Magazine. https://astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/ 
 * Smith, P. (2020, July 29). Mathematical psychology. Oxford Bibliographies. https://www.oxfordbibliographies.com/display/document/obo-9780199828340/obo-9780199828340-0266.xml#:~:text=Mathematical%20psychology%20is%20that%20branch,decision%20making%2C%20and%20motor%20control. 
+* Cepelewicz, J. (2016, April 12). How does a mathematician’s brain differ from that of a mere mortal? Scientific American. https://www.scientificamerican.com/article/how-does-a-mathematician-s-brain-differ-from-that-of-a-mere-mortal/ 
 l
