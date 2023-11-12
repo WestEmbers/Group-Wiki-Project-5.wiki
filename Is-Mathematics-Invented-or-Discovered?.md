@@ -62,6 +62,10 @@ Example of Russell's paradox:
 
 I know, you are reading this as if it is nonsense, but for the ones that are familiar with set theory, logic, and proofs then Russel's paradox is a topic you are familiar with. "Russell's paradox is the central idea that any theory of sets is a statement of the conditions under which sets are formed. In addition to simply listing the member of a set, it was initially assumed that any well-defined condition could be used to determine a set." (Russell’s Paradox (Stanford Encyclopedia of Philosophy), 2020)
 
+
+
+# To Explore More
+
 # Citations
 
 Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
