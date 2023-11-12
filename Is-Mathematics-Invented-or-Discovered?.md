@@ -19,7 +19,6 @@ The word "mathematics, is known as the science that is concerned with numbers an
 What leads us to the most important debates in the philosophy of mathematics is the questions of how do we know that 2+7=9? Is it because humans allowed us to form this idea of mathematics or would it still be 2+7=9 even if humans were never created? This is just one simple questions that can lead us down the path of the invention or discovery of mathematics, which has been in topic for thousands of years. 
 
 
-
 # The Invention of Mathematics
 
 Is mathematics invented by human beings trying to impose our way of thinking on the physical world? 
@@ -33,9 +32,10 @@ Is mathematics discovered, due to the information already being out in the world
 
 
 One of the famous mathematicians from the 1900's known as Bertrand Russell who is known for his discovery of the "Russells paradox". "Russell's contributions relating to mathematics include his **discovery** of Russell's paradox, his defense of logicism, his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus." (Bertrand Arthur William Russell, n.d.) In which is known as one of the most famous paradox in history.
+Russell's discovery of the paradox was discovered in 1901, which was then published in the "Principles of Mathematics" in 1903.  
 
 
-
+![](https://upload.wikimedia.org/wikipedia/en/5/5e/The_Principles_of_Mathematics.jpg)
 
 
 
