@@ -74,6 +74,10 @@ The physiology of the invention or discovery of mathematics is a large abundance
 
 * [Is Mathematics Discovered Or Invented, by Robert Marks II](https://evolutionnews.org/2023/07/is-mathematics-discovered-or-invented/)
 
+* [The Psychology Behind Mathematical Thinking, by Cantor's Paradise ](https://www.cantorsparadise.com/the-psychology-behind-mathematical-thinking-4fdc3ab32bfe)
+
+
+
 # Citations
 
 Famous Scientists. (2018, February 3). John von Neumann - Biography, Facts and Pictures. https://www.famousscientists.org/john-von-neumann/
