@@ -69,7 +69,7 @@ I know, you are reading this as if it is nonsense, but for the ones that are fam
 
 # To Explore Further
 
-The physiology of the invention or discovery of mathematics is a large abundance of information, and if you would like to learn more to form an opinion on which side you'll stand by, I have attached more information below. IS mathematics invented, discovered, or even both? You decide. 
+The physiology of the invention or discovery of mathematics is a large abundance of information, and if you would like to learn more to form an opinion on which side you'll stand by, I have attached more information below. Is mathematics invented, discovered, or even both? You decide. 
 
 * [Roger Penrose- Is mathematics Invented or Discovered? ](https://www.youtube.com/watch?v=ujvS2K06dg4)
 
