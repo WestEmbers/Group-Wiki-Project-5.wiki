@@ -51,3 +51,5 @@ Bertrand Arthur William Russell. (n.d.). MacTutor. https://mathshistory.st-andre
 
 
 What is the difference between a discovery and an invention? | The wonders of invention. (n.d.-b). https://www.med.tottori-u.ac.jp/hatsumeigaku/en/difference.html
+
+Wikipedia contributors. (2023, July 14). The principles of mathematics. Wikipedia. https://en.wikipedia.org/wiki/The_Principles_of_Mathematics
