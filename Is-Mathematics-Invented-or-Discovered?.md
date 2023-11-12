@@ -57,7 +57,9 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 
 "The Principles of Mathematics is a 1903 book by Bertrand Russel, in which the author presented his famous paradox and argued his thesis that mathematics and logic are identical." (Wikipedia contributors, 2023)
 
+Example of Russels Paradox: 
 
+"If R is not a member of itself, then its definition entails that it is a member of itself; yet, if it is a member of itself, then it is not a member of itself, since it is the set of all sets that are not members of themselves. The resulting contradiction is Russell's paradox." (Wikipedia contributors, 2023b)
 
 
 # Citations
@@ -79,3 +81,4 @@ What is the difference between a discovery and an invention? | The wonders of in
 
 Wikipedia contributors. (2023, July 14). The principles of mathematics. Wikipedia. https://en.wikipedia.org/wiki/The_Principles_of_Mathematics
 
+Wikipedia contributors. (2023b, November 4). Russell’s paradox. Wikipedia. https://en.wikipedia.org/wiki/Russell%27s_paradox#:~:text=If%20R%20is%20not%20a,resulting%20contradiction%20is%20Russell's%20paradox.
