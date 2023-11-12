@@ -64,7 +64,9 @@ I know, you are reading this as if it is nonsense, but for the ones that are fam
 
 
 
-# To Explore More
+# To Explore Further
+
+The physiology of the invention or discovery of mathematics is a large abundance of information, and if you would like to read more to form a opinion on which side you'll stand by, I have attached more information below. Do you belive that mathematics was invented, discovered, or even both? You decide. 
 
 # Citations
 
