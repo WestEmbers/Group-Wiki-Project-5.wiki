@@ -46,7 +46,7 @@ We can all thank John von. Neumann for creating the competitive side of us!
 
 # The Discovery of Mathematics 
 
-**Is mathematics discovered, due to the information already being out in the world and human beings are just finding it? **
+****Is mathematics discovered, due to the information already being out in the world and human beings are just finding it? ****
 
 ![](https://cdn.thecollector.com/wp-content/uploads/2022/12/bertrand-russell-paradox-explained.jpg?width=750&quality=70)
 
