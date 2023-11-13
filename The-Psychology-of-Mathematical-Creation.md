@@ -14,7 +14,7 @@ The evolution of mathematics is wholly contingent on the psychology of the indiv
 Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its research and study. Nonetheless, it has been touched upon in some works. Among them, is Poincare's _[Mathematical Creation](https://www.paradise.caltech.edu/ist4/lectures/Poincare_Reflections.pdf)_, wherein Poincare writes on the nature of mathematical creation and questions the inability of the human mind to fully encompass the logic of mathematics(Poincare, 1910). Additionally, _[The Psychology of Invention in the Mathematical Field](http://worrydream.com/refs/Hadamard%20-%20The%20psychology%20of%20invention%20in%20the%20mathematical%20field.pdf)_ discusses the cognitive processes that work within the mind to give rise to mathematical discovery. Further, it explores the psychological processes that happen within the mind by parts, dividing the process of mathematical creation into discrete chunks.
 
 
-<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="400" height="500">
+<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="280" height="350">
 
 (Hadamard, 1954)
 
