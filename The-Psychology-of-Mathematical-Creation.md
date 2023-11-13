@@ -2,23 +2,23 @@
 
  (Cepelewicz, 2016)
 
-# What is the the psychology of mathematical creation?
+# What is the Psychology of Mathematical Creation?
 The psychology of mathematical creation is the study of the mindsets, traits, and attributes that have been found to be conducive to the process of mathematical creation. At its core, it is an inquisition into the nature of the human ability to discover the mathematical constructs that reality seems to conform to. It asks for what reason is the human mind, or particular human minds, able to comprehend and advance these constructs. It is clear, without further clarification, that mathematical understanding, particularly at the fringes of mathematical discovery, is not universal and oftentimes unintuitive. Though with even a basic understanding of mathematics, comes the realization that mathematics is a system of pure, unadulterated logic. Given that, any logical mind should be able to comprehend its rules and derive its conclusions. This is evidently not the case, and so there must be some aspects of the mind that are not ubiquitous, identifying and understanding those items is the heart of the psychology of mathematical creation (Hadamard, 1954).
 
 
-# How does/has it influenced the evolution of mathematics:
-The evolution of mathematics is wholly contingent on the psychology of the individuals pursuing its advancement. The ways in which those people were influenced by their biases and the limitation those biases placed  on their ability to research new mathematics. For example, the history of imaginary numbers is rife with mathematicians unwilling to accept them, and so they were ignored, wholly due to the biases of the people doing the work. Extending this is the question of to what extent does the unconscious mind play a role in mathematical evolution, as the unconscious mind is the keeper of all such biases and neuroses, which sways, unseen, the mind of any person, let alone mathematicians (Hadamard, 1954).
+# How Has This Influenced the Evolution of Mathematics:
+The evolution of mathematics is wholly contingent on the psychology of the individuals pursuing its advancement. The ways in which those people were influenced by their biases and the limitation those biases placed on their ability to research new mathematics represents the limits of those people's ability to further mathematical research. For example, the history of imaginary numbers is rife with mathematicians unwilling to accept them, and so they were ignored, wholly due to the biases of the people doing the work. Extending this is the question of to what extent does the unconscious mind play a role in mathematical evolution, as the unconscious mind is the keeper of all such biases and neuroses, which sways, unseen, the mind of any person, let alone mathematicians (Hadamard, 1954).
 
 
-# Works discussing the nature of psychology of mathematical creation:
-Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its research and study. Nonetheless, it has been touched upon in several works. Among them, is Poincare's _[Mathematical Creation](https://www.paradise.caltech.edu/ist4/lectures/Poincare_Reflections.pdf)_, wherein Poincare expounds on the nature of mathematical creation and questions the inability of the human mind to fully encompass the logic of mathematics. Additionally, _[The Psychology of Invention in the Mathematical Field](http://worrydream.com/refs/Hadamard%20-%20The%20psychology%20of%20invention%20in%20the%20mathematical%20field.pdf)_ discusses the cognitive processes that work within the mind to give rise to mathematical discovery. Further, it explores the psychological processes that happen within the mind by parts, dividing the process of mathematical creation into discrete chunks.
+# Works Which Have Discussed the Nature of Psychology of Mathematical Creation:
+Being that the psychology of mathematical creation and discovery is a more abstract topic than mathematics itself, it has had less time time dedicated to its research and study. Nonetheless, it has been touched upon in some works. Among them, is Poincare's _[Mathematical Creation](https://www.paradise.caltech.edu/ist4/lectures/Poincare_Reflections.pdf)_, wherein Poincare writes on the nature of mathematical creation and questions the inability of the human mind to fully encompass the logic of mathematics. Additionally, _[The Psychology of Invention in the Mathematical Field](http://worrydream.com/refs/Hadamard%20-%20The%20psychology%20of%20invention%20in%20the%20mathematical%20field.pdf)_ discusses the cognitive processes that work within the mind to give rise to mathematical discovery. Further, it explores the psychological processes that happen within the mind by parts, dividing the process of mathematical creation into discrete chunks.
 
 
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b91bef66-9e1f-4545-b4b9-817a7fe50c0f" width="200" height="250">
 
 (Hadamard, 1954)
 
-# A brief survey on the psychology of two influential minds in mathematical history, Newton and Einstein
+# A Brief Survey on the Psychology of Two Influential Minds in Mathematical History, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
 
 Newton, considered an intellectual giant in the realms of physics and astronomy, was by some accounts a [paranoid genius](https://www.astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/) who wrote "of feelings of persecution, insomnia, memory loss, and loss of appetite"(Smith, 2020).
