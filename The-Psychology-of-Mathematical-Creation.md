@@ -26,7 +26,7 @@ Newton helped to define calculus, a fundamental subject of mathematics, and how 
 Often spoken in the same breath, Einstein early in his life was a quiet youth but would go on to be one of the most influential names in all physics. It was his "passionate search and emotional involvement in his findings"(Rothenberg, 2016) that would be conducive to his monumental breakthroughs. These aspects of his mentality, were undeniably fundamental to his creative and mathematical prowess.
 
 # Mathematical Psychology
-Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. It is an inversion of the discussion we have had so far. Rather than implement psychology as tool to understand mathematical advancement, it uses mathematics to provide a more rigorous, quantifiable, and examinable framework for psychology(Smith, 2020)
+Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. It is an inversion of the discussion we have had so far. Rather than implement psychology as tool to understand mathematical advancement, it uses mathematics to provide a more rigorous, quantifiable, and examinable framework for psychology. "Typical areas of interest are memory, attention, problem solving, perception, decision making, and motor control"(Smith, 2020). Its foundation is built on on empirical roots and because of that it has far reaching uses amongst other branches of psychology.
 
 # Citations:
 
