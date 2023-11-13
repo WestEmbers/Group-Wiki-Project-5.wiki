@@ -22,7 +22,9 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
 
 Newton, considered an intellectual giant in the realms of physics and astronomy, was by some accounts a [paranoid genius](https://www.astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/) who wrote of feelings of persecution, insomnia, memory loss, and loss of appetite(Smith, 2020).
- Newton helped to define calculus and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
+Newton helped to define calculus, a fundamental subject of mathematics, and how these aspects of his personality contributed to or hindered from his abilities, would once again be the domain of our subject of discussion.
+Often spoken in the same breath 
+and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
 
 # A sidenote on mathematical psychology
 Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. 
