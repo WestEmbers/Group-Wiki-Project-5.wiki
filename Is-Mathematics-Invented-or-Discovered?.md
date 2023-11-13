@@ -51,14 +51,14 @@ We can all thank John von. Neumann for creating the competitive side of us!
 ![](https://cdn.thecollector.com/wp-content/uploads/2022/12/bertrand-russell-paradox-explained.jpg?width=750&quality=70)
 
 
-One of the famous mathematicians from the 1900's known as [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) who is known for his discovery of the "Russells paradox". "Russell's contributions relating to mathematics include his **discovery** of[Russell's paradox](https://www.scientificamerican.com/article/what-is-russells-paradox/#:~:text=Russell's%20paradox%20is%20based%20on,the%20collection%20can%20shave%20himself.), his defense of logicism, his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus." (Bertrand Arthur William Russell, n.d.) In which is known as one of the most famous paradox in history.
+One of the famous mathematicians from the 1900's known as [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) who is known for his discovery of the "Russells paradox". "Russell's contributions relating to mathematics include his **discovery** of [Russell's paradox](https://www.scientificamerican.com/article/what-is-russells-paradox/#:~:text=Russell's%20paradox%20is%20based%20on,the%20collection%20can%20shave%20himself.), his defense of logicism, his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus." (Bertrand Arthur William Russell, n.d.) In which is known as one of the most famous paradox in history.
 Russell's discovery of the paradox was discovered in 1901, which was then published in the "Principles of Mathematics" in 1903.  
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/5/5e/The_Principles_of_Mathematics.jpg)
 
 
-"The Principles of Mathematics is a 1903 book by Bertrand Russel, in which the author presented his famous paradox and argued his thesis that mathematics and logic are identical." (Wikipedia contributors, 2023)
+"[The Principles of Mathematics](https://en.wikipedia.org/wiki/The_Principles_of_Mathematics) is a 1903 book by Bertrand Russel, in which the author presented his famous paradox and argued his thesis that mathematics and logic are identical." (Wikipedia contributors, 2023)
 
 Example of Russell's paradox: 
 "Consider a group of barbers who shave only those men who do not shave themselves.Suppose there is a barber in this collection who does not shave himself; then by definition of the collection, he must shave himself. But no barber in the collection can shave himself. (If so, he would be a man who does shave men who shave themselves.)" (What Is Russell’s Paradox?, 1998)
