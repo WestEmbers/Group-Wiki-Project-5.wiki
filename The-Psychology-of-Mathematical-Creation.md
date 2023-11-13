@@ -39,4 +39,3 @@ Mathematical psychology is a branch of psychological research that focuses on qu
 * Smith, P. (2020, July 29). Mathematical psychology. Oxford Bibliographies. https://www.oxfordbibliographies.com/display/document/obo-9780199828340/obo-9780199828340-0266.xml#:~:text=Mathematical%20psychology%20is%20that%20branch,decision%20making%2C%20and%20motor%20control. 
 * Cepelewicz, J. (2016, April 12). How does a mathematician’s brain differ from that of a mere mortal? Scientific American. https://www.scientificamerican.com/article/how-does-a-mathematician-s-brain-differ-from-that-of-a-mere-mortal/ 
 * Siegel, E. (2022, June 10). Ask Ethan: Will Physics Ever See Another Einstein or Newton?. Big Think. https://bigthink.com/starts-with-a-bang/another-einstein-or-newton/  
-l
