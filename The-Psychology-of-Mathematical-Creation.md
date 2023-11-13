@@ -19,6 +19,7 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 # A brief survey on the psychology of two influential minds in mathematical history, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
 
+Newton, considered an intellectual giant in the realms of physics and astronomy, was by some accounts a [paranoid genius](https://www.astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/) who wrote of feelings of persecution, insomnia, memory loss, and loss of appetite(Smith, 2020).
  Newton helped to define calculus and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
 
 # A sidenote on mathematical psychology
