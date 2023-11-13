@@ -18,7 +18,7 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 
 # A brief survey on the psychology of two influential minds in mathematical history, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
-Newton helped to define calculus and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
+ Newton helped to define calculus and Einstein fundamentally changed physics, both were peculiar individuals. Newton locked himself in his attic and Einstein kept a very lax schedule.
 
 # A sidenote on mathematical psychology
 Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. 
