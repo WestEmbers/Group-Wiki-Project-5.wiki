@@ -19,7 +19,8 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 (Hadamard, 1954)
 
 # A Brief Survey on the Psychology of Two Influential Minds in Mathematical History, Newton and Einstein
-<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
+<img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400">
+ 
 (Siegel, 2022)
 
 Newton, considered an intellectual giant in the realms of physics and astronomy, was by some accounts a [paranoid genius](https://www.astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/) who wrote "of feelings of persecution, insomnia, memory loss, and loss of appetite"(Shubinski, 2019).
