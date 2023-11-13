@@ -63,7 +63,7 @@ Russell's discovery of the paradox was discovered in 1901, which was then publis
 Example of Russell's paradox: 
 "Consider a group of barbers who shave only those men who do not shave themselves.Suppose there is a barber in this collection who does not shave himself; then by definition of the collection, he must shave himself. But no barber in the collection can shave himself. (If so, he would be a man who does shave men who shave themselves.)" (What Is Russell’s Paradox?, 1998)
 
-I know, you are reading this as if it is nonsense, but for the ones that are familiar with set theory, logic, and proofs then Russel's paradox is a topic you are familiar with. "Russell's paradox is the central idea that any theory of sets is a statement of the conditions under which sets are formed. In addition to simply listing the member of a set, it was initially assumed that any well-defined condition could be used to determine a set." (Russell’s Paradox (Stanford Encyclopedia of Philosophy), 2020)
+I know, you are reading this as if it is nonsense, but for the ones that are familiar with [set theory ](https://en.wikipedia.org/wiki/Set_theory), logic, and [proofs](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/04%3A_More_on_Sets/4.01%3A_Methods_of_Proof_for_Sets) then Russel's paradox is a topic you are familiar with. "Russell's paradox is the central idea that any theory of sets is a statement of the conditions under which sets are formed. In addition to simply listing the member of a set, it was initially assumed that any well-defined condition could be used to determine a set." (Russell’s Paradox (Stanford Encyclopedia of Philosophy), 2020)
 
 
 
