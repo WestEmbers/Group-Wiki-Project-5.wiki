@@ -25,8 +25,8 @@ Newton, considered an intellectual giant in the realms of physics and astronomy,
 Newton helped to define calculus, a fundamental subject of mathematics, and how these aspects of his personality contributed to or hindered from his abilities, would once again be the domain of our subject of discussion.
 Often spoken in the same breath, Einstein early in his life was a quiet youth but would go on to be one of the most influential names in all physics. It was his "passionate search and emotional involvement in his findings"(Rothenberg, 2016) that would be conducive to his monumental breakthroughs. These aspects of his mentality, were undeniably fundamental to his creative and mathematical prowess.
 
-# A sidenote on mathematical psychology
-Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. 
+# Mathematical Psychology
+Mathematical psychology is a branch of psychological research that focuses on quantifiable measures to create empirical models of cognitive processes. It is an inversion of the discussion we have had so far. Rather than implement psychology as tool to understand mathematical advancement, it uses mathematics to provide a more rigorous, quantifiable, and examinable framework for psychology(Smith, 2020)
 
 # Citations:
 
