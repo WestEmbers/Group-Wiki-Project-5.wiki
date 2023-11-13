@@ -20,6 +20,7 @@ Being that the psychology of mathematical creation and discovery is a more abstr
 
 # A Brief Survey on the Psychology of Two Influential Minds in Mathematical History, Newton and Einstein
 <img src="https://github.com/WestEmbers/Group-Wiki-Project-5/assets/148502150/b87dbade-feaf-40e9-a6d4-55f2f6cbebdb" width="500" height="400"> 
+(Siegel, 2022)
 
 Newton, considered an intellectual giant in the realms of physics and astronomy, was by some accounts a [paranoid genius](https://www.astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/) who wrote "of feelings of persecution, insomnia, memory loss, and loss of appetite"(Shubinski, 2019).
 Newton helped to define calculus, a fundamental subject of mathematics, and how these aspects of his personality contributed to or hindered from his abilities, would once again be the domain of our subject of discussion.
@@ -37,4 +38,5 @@ Mathematical psychology is a branch of psychological research that focuses on qu
 * Shubinski, R. (2019, December 12). Isaac Newton: A vindictive, secretive, paranoid genius. Astronomy Magazine. https://astronomy.com/science/isaac-newton-a-vindictive-secretive-paranoid-genius/ 
 * Smith, P. (2020, July 29). Mathematical psychology. Oxford Bibliographies. https://www.oxfordbibliographies.com/display/document/obo-9780199828340/obo-9780199828340-0266.xml#:~:text=Mathematical%20psychology%20is%20that%20branch,decision%20making%2C%20and%20motor%20control. 
 * Cepelewicz, J. (2016, April 12). How does a mathematician’s brain differ from that of a mere mortal? Scientific American. https://www.scientificamerican.com/article/how-does-a-mathematician-s-brain-differ-from-that-of-a-mere-mortal/ 
+* Siegel, E. (2022, June 10). Ask Ethan: Will Physics Ever See Another Einstein or Newton?. Big Think. https://bigthink.com/starts-with-a-bang/another-einstein-or-newton/ 
 l
